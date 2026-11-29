@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Озвучка текста онлайн бесплатно — бот в Telegram, голос и видео</title>
+<meta name="description" content="Озвучить текст бесплатно в Telegram: голосовое, MP3 или видео с субтитрами для Shorts и Клипов. 3 голоса, ударения, 1000 символов в день бесплатно.">
+<meta name="keywords" content="озвучка текста, озвучить текст, озвучка текста онлайн бесплатно, текст в речь, синтез речи, голос для видео, озвучка для shorts, озвучка для клипов, tts бот телеграм">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Озвучка текста бесплатно — бот в Telegram">
+<meta property="og:description" content="Текст → голосовое, MP3 или видео с субтитрами за пару секунд. 1000 символов в день бесплатно.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Озвучка текста | Голос для видео",
+  "alternateName": "@ozvuchka_golos_bot",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Telegram",
+  "url": "https://t.me/ozvuchka_golos_bot",
+  "description": "Telegram-бот для озвучки текста: голосовое, MP3 или вертикальное видео с субтитрами. Три голоса, исправление ударений.",
+  "inLanguage": "ru",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB", "description": "1000 символов в день бесплатно"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Как озвучить текст бесплатно?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Откройте бота @ozvuchka_golos_bot в Telegram, нажмите «Старт» и отправьте текст. Через пару секунд придёт голосовое сообщение. Каждый день доступно 1000 символов бесплатно."}},
+    {"@type": "Question", "name": "Можно ли получить озвучку в MP3?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Да. В меню /format выберите «MP3-файл» — бот пришлёт аудио в стандартном качестве 44,1 кГц, которое можно сразу вставить в монтаж."}},
+    {"@type": "Question", "name": "Как сделать видео с озвучкой и субтитрами для Shorts и Клипов?",
+     "acceptedAnswer": {"@type": "Answer", "text": "В /format выберите «Видео с субтитрами» и отправьте текст. Бот пришлёт вертикальное видео 1080×1920 с голосом и субтитрами, а также файл субтитров .srt. Если отправить фото с текстом в подписи, фото станет фоном видео."}},
+    {"@type": "Question", "name": "Что делать, если неправильное ударение?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Поставьте знак + перед ударной гласной: з+амок или зам+ок. Часто встречающиеся слова можно один раз добавить в личный словарь командой /slovar."}},
+    {"@type": "Question", "name": "Какие голоса есть в боте?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Три русских нейросетевых голоса: женский — Ирина, мужские — Денис и Дмитрий. Голос выбирается командой /voice."}},
+    {"@type": "Question", "name": "Сколько стоит озвучка?",
+     "acceptedAnswer": {"@type": "Answer", "text": "1000 символов в день бесплатно. Если нужно больше, можно купить пакет символов, который не сгорает. После любой покупки видео выдаются без надписи о боте."}}
+  ]
+}
+</script>
+<style>
+  :root { --bg1:#111840; --bg2:#6e28c8; --acc:#facc15; --txt:#1b1f3b; --muted:#5b6078; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Roboto, Arial, sans-serif; color:var(--txt); line-height:1.6; background:#f6f5fb; }
+  a { color:inherit; }
+  .hero { background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:#fff; padding:64px 20px 72px; text-align:center; }
+  .hero h1 { font-size:clamp(28px,5vw,46px); line-height:1.2; margin:0 0 16px; }
+  .hero p { font-size:clamp(17px,2.4vw,21px); max-width:720px; margin:0 auto 28px; color:#e2e4ff; }
+  .btn { display:inline-block; background:var(--acc); color:var(--bg1); font-weight:700; font-size:19px; text-decoration:none;
+         padding:16px 34px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .btn:hover { transform:translateY(-1px); }
+  .badges { margin-top:22px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .badges span { background:rgba(255,255,255,.14); padding:6px 14px; border-radius:999px; font-size:15px; }
+  main { max-width:960px; margin:0 auto; padding:0 20px; }
+  section { padding:48px 0 8px; }
+  h2 { font-size:clamp(23px,3.4vw,30px); margin:0 0 20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .grid.four { grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+  .card { background:#fff; overflow-wrap:anywhere; border-radius:16px; padding:20px 22px; box-shadow:0 2px 10px rgba(30,20,80,.07); }
+  .card h3 { margin:0 0 6px; font-size:19px; }
+  .card p { margin:0; color:var(--muted); }
+  ol.steps { padding-left:22px; font-size:18px; } ol.steps li { margin-bottom:8px; }
+  code { background:#ece9fb; padding:2px 6px; border-radius:6px; }
+  details { background:#fff; border-radius:12px; padding:14px 18px; margin-bottom:10px; box-shadow:0 1px 6px rgba(30,20,80,.06); }
+  summary { font-weight:600; cursor:pointer; font-size:18px; }
+  details p { margin:10px 0 0; color:var(--muted); }
+  .cta { text-align:center; padding:48px 0 64px; }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:24px 20px 40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Озвучка текста онлайн бесплатно — прямо в Telegram</h1>
+  <p>Отправьте текст боту и через пару секунд получите голосовое, MP3 или готовое видео с субтитрами для Shorts, VK Клипов и Reels.</p>
+  <a class="btn" href="https://t.me/ozvuchka_golos_bot">🎙 Открыть бота в Telegram</a>
+  <div class="badges"><span>3 голоса</span><span>MP3</span><span>Видео 9:16 с субтитрами</span><span>1000 символов в день бесплатно</span></div>
+</header>
+
+<main>
+  <section>
+    <h2>Что умеет бот озвучки</h2>
+    <div class="grid">
+      <div class="card"><h3>🎙 Текст в голос</h3><p>Озвучивает любой текст на русском языке нейросетевым голосом: голосовое сообщение прямо в чате.</p></div>
+      <div class="card"><h3>🎧 MP3 для монтажа</h3><p>Аудиофайл в стандартном качестве — сразу вставляется в CapCut, VN, Premiere и другие редакторы.</p></div>
+      <div class="card"><h3>🎬 Видео с субтитрами</h3><p>Готовый вертикальный ролик 1080×1920 с озвучкой и крупными субтитрами в такт речи + файл .srt.</p></div>
+      <div class="card"><h3>🖼 Фото на фоне</h3><p>Пришлите фото с текстом в подписи — получите видео, где ваше фото стало фоном.</p></div>
+      <div class="card"><h3>✏️ Правильные ударения</h3><p>Поставьте + перед ударной гласной (з+амок / зам+ок) или сохраните слово в личный словарь.</p></div>
+      <div class="card"><h3>👩 👨 Три голоса</h3><p>Женский голос Ирина и мужские голоса Денис и Дмитрий — выбирайте под задачу.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Как озвучить текст за 10 секунд</h2>
+    <ol class="steps">
+      <li>Откройте <a href="https://t.me/ozvuchka_golos_bot">@ozvuchka_golos_bot</a> и нажмите «Старт».</li>
+      <li>Выберите голос командой <code>/voice</code> и формат командой <code>/format</code>: голосовое, MP3 или видео.</li>
+      <li>Отправьте текст — бот пришлёт готовую озвучку.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Кому пригодится озвучка текста</h2>
+    <div class="grid four">
+      <div class="card"><h3>Авторам Shorts и Клипов</h3><p>Голос за кадром для коротких видео без записи своего голоса и без микрофона.</p></div>
+      <div class="card"><h3>Продавцам на маркетплейсах</h3><p>Озвучка роликов и видеообложек для карточек товаров на Ozon и Wildberries.</p></div>
+      <div class="card"><h3>Админам каналов и групп</h3><p>Аудиоверсии постов для Telegram и ВКонтакте — подписчики слушают, а не читают.</p></div>
+      <div class="card"><h3>Бизнесу</h3><p>Приветствия для автоответчика и голосового меню, озвучка инструкций и презентаций.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Частые вопросы</h2>
+    <details><summary>Как озвучить текст бесплатно?</summary><p>Откройте бота @ozvuchka_golos_bot в Telegram, нажмите «Старт» и отправьте текст. Каждый день доступно 1000 символов бесплатно.</p></details>
+    <details><summary>Можно ли получить озвучку в MP3?</summary><p>Да. В меню /format выберите «MP3-файл» — бот пришлёт аудио 44,1 кГц, которое можно сразу вставить в монтаж.</p></details>
+    <details><summary>Как сделать видео с озвучкой и субтитрами для Shorts и Клипов?</summary><p>В /format выберите «Видео с субтитрами» и отправьте текст. Бот пришлёт вертикальное видео 1080×1920 и файл субтитров .srt. Фото с текстом в подписи станет фоном видео.</p></details>
+    <details><summary>Что делать, если неправильное ударение?</summary><p>Поставьте знак + перед ударной гласной: з+амок или зам+ок. Частые слова можно один раз добавить в личный словарь командой /slovar.</p></details>
+    <details><summary>Какие голоса есть в боте?</summary><p>Три русских нейросетевых голоса: женский — Ирина, мужские — Денис и Дмитрий.</p></details>
+    <details><summary>Сколько стоит озвучка?</summary><p>1000 символов в день бесплатно. Если нужно больше — пакеты символов, которые не сгорают. После любой покупки видео выдаются без надписи о боте.</p></details>
+  </section>
+
+  <section class="cta">
+    <h2>Попробуйте озвучку бесплатно</h2>
+    <a class="btn" href="https://t.me/ozvuchka_golos_bot">Открыть @ozvuchka_golos_bot</a>
+  </section>
+</main>
+
+<footer>Бот озвучки текста в Telegram — <a href="https://t.me/ozvuchka_golos_bot">@ozvuchka_golos_bot</a></footer>
+</body>
+</html>
