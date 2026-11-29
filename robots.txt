@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://haratyang151-beep.github.io/sitemap.xml
