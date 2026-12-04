@@ -72,8 +72,28 @@
   @media (max-width:600px){ table{font-size:14px} th,td{padding:8px 9px} article{font-size:17px} }
   footer { text-align:center; color:var(--muted); font-size:14px; padding:24px 20px 40px; }
 </style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114887867', 'ym');
+
+    ym(114887867, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+
+    // Цели: нажатие на ссылку бота и на обратную связь
+    document.addEventListener('click', function (ev) {
+        var a = ev.target.closest ? ev.target.closest('a[href*="t.me/ozvuchka_golos_bot"]') : null;
+        if (!a) return;
+        ym(114887867, 'reachGoal', a.href.indexOf('start=feedback') !== -1 ? 'feedback' : 'open_bot');
+    });
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><div><img src="https://mc.yandex.ru/watch/114887867" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
 <header>
   <div class="crumbs"><a href="/">Озвучка текста</a> › Статьи</div>
@@ -146,7 +166,8 @@
   <details><summary>Как добавить субтитры к озвучке?</summary><p>Выберите формат «Видео с субтитрами»: придёт готовый ролик 9:16 с голосом и субтитрами, а также файл .srt для своего монтажа.</p></details>
   <details><summary>Что делать, если нейросеть неправильно ставит ударение?</summary><p>Поставьте знак + перед ударной гласной: з+амок, гор+е. Частые слова можно добавить в личный словарь командой /slovar.</p></details>
 
-  <p style="margin-top:34px">← <a href="/">Вернуться на главную: озвучка текста онлайн бесплатно</a></p>
+  <p style="margin-top:34px">Читайте также: <a href="/ozvuchka-v-mp3.html">Как озвучить текст в MP3 бесплатно</a></p>
+  <p>← <a href="/">Вернуться на главную: озвучка текста онлайн бесплатно</a></p>
 </article>
 
 <footer>Бот озвучки текста в Telegram — <a href="https://t.me/ozvuchka_golos_bot">@ozvuchka_golos_bot</a> · <a href="https://t.me/ozvuchka_golos_bot?start=feedback">Обратная связь</a></footer>
