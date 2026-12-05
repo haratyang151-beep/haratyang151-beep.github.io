@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аудиоверсия поста для Telegram-канала и ВК: как озвучить текст</title>
+<meta name="description" content="Как сделать аудиоверсию поста для Telegram-канала или группы ВК: озвучка текста нейросетью, голосовое сообщение или MP3, советы по публикации.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://haratyang151-beep.github.io/audioversiya-posta-telegram.html">
+<meta property="og:image" content="https://haratyang151-beep.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://haratyang151-beep.github.io/preview.jpg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Аудиоверсия поста для Telegram-канала и группы ВКонтакте">
+<meta property="og:description" content="Как добавить к посту голосовую версию, чтобы подписчики могли слушать, а не читать.">
+<meta property="og:url" content="https://haratyang151-beep.github.io/audioversiya-posta-telegram.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Аудиоверсия поста для Telegram-канала и группы ВКонтакте",
+  "inLanguage": "ru",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "mainEntityOfPage": "https://haratyang151-beep.github.io/audioversiya-posta-telegram.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Озвучка текста | @ozvuchka_golos_bot",
+    "url": "https://haratyang151-beep.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Как сделать голосовую версию поста для Telegram-канала?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Отправьте текст поста боту @ozvuchka_golos_bot в формате «Голосовое» и перешлите полученное голосовое сообщение в свой канал."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли выложить озвучку поста во ВКонтакте?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да: выберите в боте формат «MP3-файл» и прикрепите аудио к посту в группе."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько символов можно озвучить за раз?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "До 4000 символов в одном сообщении. Длинный пост разбейте на части."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { --bg1:#111840; --bg2:#6e28c8; --acc:#facc15; --txt:#1b1f3b; --muted:#5b6078; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Roboto, Arial, sans-serif; color:var(--txt); line-height:1.7; background:#f6f5fb; }
+  a { color:var(--bg2); }
+  header { background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:#fff; padding:18px 20px 48px; }
+  .crumbs { max-width:760px; margin:0 auto 26px; font-size:14px; opacity:.85; }
+  .crumbs a { color:#fff; }
+  header h1 { max-width:760px; margin:0 auto; font-size:clamp(27px,4.6vw,40px); line-height:1.25; }
+  header p { max-width:760px; margin:14px auto 0; color:#e2e4ff; font-size:18px; }
+  article { max-width:760px; margin:0 auto; padding:10px 20px 20px; font-size:18px; }
+  h2 { font-size:clamp(22px,3.2vw,28px); margin:40px 0 12px; line-height:1.3; }
+  ol li, ul li { margin-bottom:8px; }
+  code { background:#ece9fb; padding:2px 6px; border-radius:6px; }
+  .tip { background:#fff; border-left:5px solid var(--acc); border-radius:10px; padding:14px 18px; margin:22px 0; box-shadow:0 2px 10px rgba(30,20,80,.06); }
+  .cta { text-align:center; background:#fff; border-radius:18px; padding:28px 20px; margin:40px 0; box-shadow:0 2px 12px rgba(30,20,80,.08); }
+  .btn { display:inline-block; background:var(--acc); color:var(--bg1); font-weight:700; font-size:18px; text-decoration:none;
+         padding:14px 30px; border-radius:999px; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; font-size:16px; }
+  th, td { padding:10px 14px; border-bottom:1px solid #ecebf3; text-align:left; }
+  th { background:#ece9fb; }
+  details { background:#fff; border-radius:12px; padding:14px 18px; margin-bottom:10px; box-shadow:0 1px 6px rgba(30,20,80,.06); }
+  summary { font-weight:600; cursor:pointer; }
+  details p { margin:10px 0 0; color:var(--muted); }
+  @media (max-width:600px){ table{font-size:14px} th,td{padding:8px 9px} article{font-size:17px} }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:24px 20px 40px; }
+</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114887867', 'ym');
+
+    ym(114887867, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+
+    // Цели: нажатие на ссылку бота и на обратную связь
+    document.addEventListener('click', function (ev) {
+        var a = ev.target.closest ? ev.target.closest('a[href*="t.me/ozvuchka_golos_bot"]') : null;
+        if (!a) return;
+        ym(114887867, 'reachGoal', a.href.indexOf('start=feedback') !== -1 ? 'feedback' : 'open_bot');
+    });
+</script>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<noscript><div><img src="https://mc.yandex.ru/watch/114887867" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+<header>
+  <div class="crumbs"><a href="/">Озвучка текста</a> › Статьи</div>
+  <h1>Аудиоверсия поста для Telegram-канала и группы ВКонтакте</h1>
+  <p>Как добавить к посту голосовую версию, чтобы подписчики могли слушать, а не читать.</p>
+</header>
+
+<article>
+  <p>Не все подписчики готовы читать длинный пост: кто-то за рулём, кто-то в дороге, кому-то просто удобнее слушать. Аудиоверсия поста решает это — и делает канал заметнее среди одинаковых текстовых каналов.</p>
+
+  <h2>Зачем каналу аудиоверсии постов</h2>
+  <ul>
+    <li><b>Удобство подписчиков</b> — пост можно послушать, не отрываясь от дел.</li>
+    <li><b>Доступность</b> — людям со слабым зрением проще слушать, чем читать.</li>
+    <li><b>Отличие от конкурентов</b> — голосовые посты выделяются в ленте.</li>
+  </ul>
+
+  <h2>Как сделать аудиоверсию: пошагово</h2>
+  <ol>
+    <li>Скопируйте текст поста.</li>
+    <li>Откройте Telegram-бота <a href="https://t.me/ozvuchka_golos_bot">@ozvuchka_golos_bot</a>.</li>
+    <li>В <code>/format</code> выберите формат:
+      <ul>
+        <li><b>«Голосовое»</b> — для Telegram-канала: перешлите голосовое из бота в канал;</li>
+        <li><b>«MP3-файл»</b> — для ВКонтакте или если хотите выложить аудио с названием.</li>
+      </ul>
+    </li>
+    <li>Отправьте текст — до 4000 символов за раз.</li>
+    <li>Опубликуйте пост и сразу после него — аудиоверсию.</li>
+  </ol>
+  <div class="tip">💡 Подпишите аудио: «🎧 Аудиоверсия поста» — так подписчики сразу поймут, что это тот же текст голосом.</div>
+
+  <h2>Как подготовить текст поста к озвучке</h2>
+  <ol>
+    <li><b>Уберите эмодзи и хэштеги</b> из текста для озвучки — голос их не прочитает так, как они выглядят.</li>
+    <li><b>Ссылки замените словами:</b> «ссылка в посте» вместо адреса.</li>
+    <li><b>Числа и даты</b> пишите словами, если важно, как они прозвучат.</li>
+    <li><b>Ударения</b> в именах и терминах исправляйте знаком <code>+</code> перед гласной.</li>
+  </ol>
+
+  <h2>Длинный пост</h2>
+  <p>За один раз бот озвучивает до 4000 символов. Длинный лонгрид разбейте на части по смыслу и опубликуйте несколько голосовых подряд — или склейте MP3 в любом аудиоредакторе.</p>
+
+  <h2>Сколько это стоит</h2>
+  <p>Каждый день доступно 1000 символов бесплатно — этого хватает на один-два коротких поста. Для ежедневных лонгридов удобнее пакет символов: купленные символы не сгорают.</p>
+
+  <div class="cta">
+    <h2 style="margin-top:0">Сделайте аудиоверсию своего поста</h2>
+    <p style="color:var(--muted)">1000 символов в день бесплатно · 3 голоса · MP3 и видео с субтитрами</p>
+    <a class="btn" href="https://t.me/ozvuchka_golos_bot">🎙 Открыть бота в Telegram</a>
+  </div>
+
+  <h2>Частые вопросы</h2>
+  <details><summary>Как сделать голосовую версию поста для Telegram-канала?</summary><p>Отправьте текст поста боту @ozvuchka_golos_bot в формате «Голосовое» и перешлите полученное голосовое сообщение в свой канал.</p></details>
+  <details><summary>Можно ли выложить озвучку поста во ВКонтакте?</summary><p>Да: выберите в боте формат «MP3-файл» и прикрепите аудио к посту в группе.</p></details>
+  <details><summary>Сколько символов можно озвучить за раз?</summary><p>До 4000 символов в одном сообщении. Длинный пост разбейте на части.</p></details>
+
+  <p style="margin-top:34px">Читайте также: <a href="/ozvuchka-dlya-shorts.html">Как сделать озвучку для шортс бесплатно</a> · <a href="/ozvuchka-v-mp3.html">Как озвучить текст в MP3 бесплатно</a> · <a href="/ozvuchka-video-dlya-marketpleysov.html">Озвучка видео для карточек товаров на Ozon и Wildberries</a></p>
+  <p>← <a href="/">Вернуться на главную: озвучка текста онлайн бесплатно</a></p>
+</article>
+
+<footer>Бот озвучки текста в Telegram — <a href="https://t.me/ozvuchka_golos_bot">@ozvuchka_golos_bot</a> · <a href="https://t.me/ozvuchka_golos_bot?start=feedback">Обратная связь</a></footer>
+</body>
+</html>
